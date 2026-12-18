@@ -2,7 +2,7 @@
 
 An interactive photographic atlas of Independence Day fireworks in the United States. Explore 2,965 Flickr photographs dated from 2004 to 2026, starting with a rotating globe of images. Select a photograph to see who took it, when it was taken, and how its colors break down. Select a city to explore its skyline, viewing spots, and waterways.
 
-[Explore Fireworks Atlas](https://shh214.github.io/fireworks-atlas/)
+[Explore Fireworks Atlas](https://haihangs.github.io/fireworks-atlas/)
 
 ## Inside the atlas
 
